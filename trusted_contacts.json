@@ -1,0 +1,23 @@
+{
+    "trusted_contacts": {
+        "comment": "Add Telegram chat IDs or usernames of trusted contacts",
+        "high_trust": [
+            "example_username",
+            "123456789"
+        ],
+        "medium_trust": []
+    },
+    "auto_approve_settings": {
+        "enabled": true,
+        "high_trust_auto_approve": true,
+        "medium_trust_auto_approve": false,
+        "max_urgency_auto_approve": "MEDIUM",
+        "require_review_if_spam_flagged": true,
+        "require_review_if_contains_keywords": [
+            "money",
+            "urgent",
+            "password",
+            "account"
+        ]
+    }
+}
